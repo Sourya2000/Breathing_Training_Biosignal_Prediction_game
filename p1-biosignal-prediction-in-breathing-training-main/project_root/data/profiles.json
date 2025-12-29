@@ -1,0 +1,15 @@
+{
+    "_comment": "Add characteristics as needed",
+    "profiles": [
+        {
+            "name": "Max",
+            "age": "21",
+            "gender": "male"
+        },
+        {
+            "name": "Test",
+            "age": "21",
+            "gender": "male"
+        }
+    ]
+}

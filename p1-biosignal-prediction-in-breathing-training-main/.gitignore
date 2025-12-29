@@ -1,0 +1,13 @@
+.venv
+__pycache__
+.mypy_cache
+.env
+
+# Remove any test_*.txt files
+**/test_*.txt
+
+# Ignore project files
+project_root/data/sessions/*
+log*
+!log*.py
+project_root/data/users.db
